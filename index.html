@@ -1,0 +1,1025 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSTT ISTN Q - KOLEKSI | Edukasi Jurnal Internasional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-dark: #3b1106;
+            --primary-red: #a81c1c;
+            --accent-glow: #e0e0e0;
+            --bg-light: #fffaf8;
+            --card-bg: #ffffff;
+            --text-dark: #222222;
+            --text-muted: #666666;
+            --border-color: #f0d8d0;
+            --shadow-glow: 0 0 15px rgba(180, 180, 180, 0.6);
+        }
+
+        [data-theme="dark"] {
+            --primary-dark: #1f0803;
+            --primary-red: #d32f2f;
+            --accent-glow: #555555;
+            --bg-light: #121212;
+            --card-bg: #1e1e1e;
+            --text-dark: #f1f1f1;
+            --text-muted: #aaaaaa;
+            --border-color: #333333;
+            --shadow-glow: 0 0 18px rgba(200, 200, 200, 0.25);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        body {
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--primary-dark);
+            color: #ffffff;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-title {
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+        }
+
+        .logo-title span {
+            color: #ff5252;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #f0f0f0;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #ff5252;
+        }
+
+        .theme-toggle {
+            background: transparent;
+            border: 1px solid #ffffff;
+            color: #ffffff;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary-red) 100%);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            background: rgba(255, 255, 255, 0.2);
+            padding: 0.4rem 1.2rem;
+            border-radius: 50px;
+            display: inline-block;
+            font-weight: 700;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.15rem;
+            opacity: 0.95;
+            margin-bottom: 1.8rem;
+        }
+
+        .hero-meta {
+            background: rgba(0, 0, 0, 0.25);
+            padding: 1rem;
+            border-radius: 12px;
+            display: inline-block;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            text-align: left;
+        }
+
+        .hero-meta div {
+            margin: 4px 0;
+        }
+
+        .btn-primary {
+            background-color: #ffffff;
+            color: var(--primary-red);
+            padding: 0.8rem 2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background-color: #fff0f0;
+        }
+
+        /* Container & Section */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--primary-red);
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+            font-size: 1rem;
+        }
+
+        /* Filter & Search Bar */
+        .filter-container {
+            background-color: var(--card-bg);
+            padding: 1.5rem;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            margin-bottom: 2.5rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+        }
+
+        .search-box {
+            flex: 1;
+            min-width: 280px;
+            position: relative;
+        }
+
+        .search-box input {
+            width: 100%;
+            padding: 0.75rem 1rem 0.75rem 2.5rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            outline: none;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            font-size: 0.95rem;
+        }
+
+        .search-box i {
+            position: absolute;
+            left: 1rem;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--text-muted);
+        }
+
+        .filter-select {
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            font-weight: 600;
+            outline: none;
+            cursor: pointer;
+        }
+
+        /* 5 Column Grid Layout */
+        .journal-grid {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1.25rem;
+        }
+
+        /* Responsive Breakpoints for 5-column requirement */
+        @media (max-width: 1300px) {
+            .journal-grid { grid-template-columns: repeat(3, 1fr); }
+        }
+        @media (max-width: 900px) {
+            .journal-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 600px) {
+            .journal-grid { grid-template-columns: 1fr; }
+        }
+
+        /* Journal Card with Glow & Hologram Wolfs */
+        .journal-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.25rem;
+            position: relative;
+            box-shadow: var(--shadow-glow);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .journal-card:hover {
+            transform: translateY(-50px) scale(1.02);
+            box-shadow: 0 0 25px rgba(220, 220, 220, 0.9);
+        }
+
+        /* Hologram Wolf Decor in Corners */
+        .wolf-corner {
+            position: absolute;
+            width: 32px;
+            height: 32px;
+            opacity: 0.75;
+            pointer-events: none;
+            filter: drop-shadow(0 0 4px #00e5ff);
+        }
+        .wolf-tl { top: 4px; left: 4px; }
+        .wolf-tr { top: 4px; right: 4px; transform: scaleX(-1); }
+        .wolf-bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+        .wolf-br { bottom: 4px; right: 4px; transform: scale(-1); }
+
+        .badge-q {
+            align-self: flex-start;
+            background-color: var(--primary-red);
+            color: white;
+            padding: 0.25rem 0.6rem;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            font-weight: 800;
+            margin-bottom: 0.75rem;
+        }
+
+        .card-title {
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 0.5rem;
+            line-height: 1.3;
+        }
+
+        .card-info {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-bottom: 0.4rem;
+        }
+
+        .card-info strong {
+            color: var(--text-dark);
+        }
+
+        .apc-box {
+            background-color: var(--bg-light);
+            border-left: 3px solid var(--primary-red);
+            padding: 0.5rem;
+            font-size: 0.8rem;
+            margin: 0.75rem 0;
+            border-radius: 0 6px 6px 0;
+        }
+
+        .verify-note {
+            font-size: 0.72rem;
+            color: #d32f2f;
+            font-style: italic;
+            margin-top: 0.2rem;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .card-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 0.4rem;
+            margin-top: 0.8rem;
+        }
+
+        .btn-card {
+            display: block;
+            text-align: center;
+            padding: 0.4rem;
+            font-size: 0.78rem;
+            font-weight: 700;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: opacity 0.2s;
+        }
+
+        .btn-official {
+            background-color: var(--primary-dark);
+            color: #ffffff;
+        }
+
+        .btn-sinta {
+            background-color: #2196F3;
+            color: #ffffff;
+        }
+
+        .btn-card:hover {
+            opacity: 0.85;
+        }
+
+        /* Education & Info Sections */
+        .edu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .edu-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+        }
+
+        .edu-card h3 {
+            color: var(--primary-red);
+            margin-bottom: 0.8rem;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .warning-box {
+            background-color: rgba(168, 28, 28, 0.08);
+            border: 2px dashed var(--primary-red);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+            color: var(--text-dark);
+        }
+
+        .warning-box h4 {
+            color: var(--primary-red);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 0.5rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: #ffffff;
+            text-align: center;
+            padding: 2rem 1rem;
+            margin-top: 4rem;
+            font-size: 0.9rem;
+        }
+
+        /* Back to Top Button */
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--primary-red);
+            color: white;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s, visibility 0.3s;
+            z-index: 1000;
+            border: none;
+        }
+
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Responsive Mobile Nav */
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 0.8rem;
+            }
+            .hero h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <svg style="display: none;">
+        <symbol id="wolf-hologram" viewBox="0 0 100 100">
+            <path d="M50 15 L30 35 L20 20 L25 55 L35 65 L50 90 L65 65 L75 55 L80 20 L70 35 Z" fill="none" stroke="#00f3ff" stroke-width="4" stroke-linejoin="round"/>
+            <circle cx="38" cy="45" r="4" fill="#00f3ff"/>
+            <circle cx="62" cy="45" r="4" fill="#00f3ff"/>
+            <polygon points="50,55 43,62 57,62" fill="#ff00a0"/>
+            <path d="M35 28 L45 38 M65 28 L55 38" stroke="#00f3ff" stroke-width="3"/>
+        </symbol>
+    </svg>
+
+    <header>
+        <div class="navbar">
+            <div class="logo-area">
+                <i class="fa-solid fa-graduation-cap fa-xl" style="color: #ff5252;"></i>
+                <div class="logo-title">FSTT ISTN <span>Q-KOLEKSI</span></div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+                <li><a href="#daftar-jurnal">Daftar Jurnal</a></li>
+                <li><a href="#edukasi-apc">Edukasi APC</a></li>
+                <li><a href="#tips-submit">Tips Submit</a></li>
+                <li><button class="theme-toggle" id="themeToggle"><i class="fa-solid fa-moon"></i> Mode</button></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero" id="beranda">
+        <div class="hero-content">
+            <div class="hero-badge"><i class="fa-solid fa-flask"></i> Portal Edukasi Publikasi Ilmiah</div>
+            <h1>FSTT ISTN Q - KOLEKSI</h1>
+            <p>Edukasi Publikasi Ilmiah: Jurnal INTERNASIONAL, Scope, dan APC</p>
+            
+            <div class="hero-meta">
+                <div><i class="fa-solid fa-laptop-code"></i> <strong>Karya PKL:</strong> Fakhri Husain (SMK AL-MUHTADIN)</div>
+                <div><i class="fa-solid fa-building-columns"></i> <strong>Lokasi:</strong> Labkom Si/TIF FSTT ISTN</div>
+                <div><i class="fa-solid fa-user-tie"></i> <strong>Pembimbing:</strong> Riadi Marta Dinata</div>
+            </div>
+            <br>
+            <a href="#daftar-jurnal" class="btn-primary"><i class="fa-solid fa-magnifying-glass"></i> Lihat Daftar Jurnal</a>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section id="tentang" style="margin-bottom: 3rem;">
+            <div class="section-title">
+                <h2>Tentang Program</h2>
+                <p>Media Pembelajaran Praktik Kerja Lapangan (PKL) Siswa SMK di FSTT ISTN</p>
+            </div>
+            <div class="edu-card">
+                <p>Website ini dikembangkan oleh <strong>Fakhri Husain</strong> dari <strong>SMK AL-MUHTADIN</strong> selama menjalani program Praktik Kerja Lapangan (PKL) di Laboratorium Komputer Sistem Informasi & Teknik Informatika (Labkom Si/TIF) Fakultas Sains dan Teknologi Terapan (FSTT) ISTN, di bawah bimbingan <strong>Riadi Marta Dinata</strong>.</p>
+                <br>
+                <p><strong>Tujuan Pembuatan:</strong> Berfungsi sebagai sarana latihan pengembangan web modern sekaligus media edukasi awal bagi mahasiswa, siswa PKL, dan akademisi untuk memahami direktori jurnal internasional bereputasi (Q1-Q4), cakupan topik (scope), link resmi, serta estimasi Article Processing Charge (APC).</p>
+            </div>
+        </section>
+
+        <section id="daftar-jurnal">
+            <div class="section-title">
+                <h2>Daftar Jurnal Internasional Target</h2>
+                <p>Edukasi Pemilihan Jurnal Berdasarkan Scope dan Biaya APC</p>
+            </div>
+
+            <div class="filter-container">
+                <div class="search-box">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Cari nama jurnal, kata kunci, atau topik riset...">
+                </div>
+                <div>
+                    <select class="filter-select" id="scopeFilter">
+                        <option value="ALL">Semua Bidang Scope</option>
+                        <option value="AI">AI & Machine Learning</option>
+                        <option value="Computer">Computer Science / IT</option>
+                        <option value="GIS">GIS & Geografi</option>
+                        <option value="Education">Pendidikan & Literasi</option>
+                        <option value="Cyber">Keamanan / Hukum Cyber</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="journal-grid" id="journalGrid">
+            </div>
+        </section>
+
+        <section id="edukasi-apc" style="margin-top: 4rem;">
+            <div class="section-title">
+                <h2>Edukasi Publikasi & APC</h2>
+                <p>Pahami Istilah Penting Sebelum Mengirimkan Artikel Ilmiah</p>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-award"></i> Apa itu Peringkat Quartile (Q)?</h3>
+                    <p>Peringkat Quartile (Q1, Q2, Q3, Q4) adalah sistem pengelompokan tingkat pengaruh atau reputasi jurnal internasional yang terindeks dalam basis data seperti Scopus. Q1 merupakan tingkat tertinggi (top 25%).</p>
+                </div>
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-bullseye"></i> Apa itu Scope Jurnal?</h3>
+                    <p>Scope adalah cakupan bidang keilmuan spesifik yang diterima oleh jurnal. Mengirimkan artikel di luar <i>scope</i> akan menyebabkan penolakan langsung (desk rejection) oleh Editor.</p>
+                </div>
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-file-invoice-dollar"></i> Apa itu APC?</h3>
+                    <p>APC (Article Processing Charge) adalah biaya pemrosesan penerbitan artikel Open Access. Tidak semua jurnal memungut APC; jalur konvensional/subskripsi umumnya gratis bagi penulis.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+                <h3 style="color: var(--primary-red); margin-bottom: 1rem;"><i class="fa-solid fa-list-check"></i> Skema Kategori APC:</h3>
+                <div class="edu-grid">
+                    <div class="edu-card">
+                        <strong>1. Gratis (Diamond Open Access / Regular)</strong>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Penulis tidak dikenakan biaya publikasi, atau publikasi ditanggung oleh lembaga nirlaba/konsorsium.</p>
+                    </div>
+                    <div class="edu-card">
+                        <strong>2. Berbayar (Gold Open Access)</strong>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Wajib membayar APC setelah artikel dinyatakan diterima (accepted) agar dapat diakses publik secara bebas.</p>
+                    </div>
+                    <div class="edu-card">
+                        <strong>3. APC Waiver (Keringanan)</strong>
+                        <p style="font-size: 0.9rem; color: var(--text-muted);">Fasilitas pembebasan atau diskon biaya APC bagi penulis dari negara berkembang atau yang memenuhi syarat finansial.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips-submit" style="margin-top: 4rem;">
+            <div class="section-title">
+                <h2>Tips Memilih & Submit Jurnal</h2>
+                <p>Panduan Sederhana Bagi Mahasiswa dan Peneliti Pemula</p>
+            </div>
+
+            <div class="edu-grid">
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-1"></i> Sesuaikan Scope</h3>
+                    <p>Baca daftar artikel terbitan terbaru di jurnal target untuk memastikan topik tulisan Anda selaras.</p>
+                </div>
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-2"></i> Pakai Template Resmi</h3>
+                    <p>Unduh template penulisan resmi langsung dari situs jurnal target dan ikuti panduan gaya selingkung secara persis.</p>
+                </div>
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-3"></i> Hindari Jurnal Predator</h3>
+                    <p>Waspadai situs web tiruan (hijacked journal) dan pastikan pengiriman artikel dilakukan lewat domain resmi penerbit.</p>
+                </div>
+                <div class="edu-card">
+                    <h3><i class="fa-solid fa-4"></i> Cek Lisensi & APC</h3>
+                    <p>Verifikasi informasi biaya penerbitan secara transparan langsung pada situs web resmi penerbit sebelum melakukan submit.</p>
+                </div>
+            </div>
+
+            <div class="warning-box">
+                <h4><i class="fa-solid fa-triangle-exclamation"></i> Peringatan Akademik & Disclaimer</h4>
+                <p>Informasi biaya APC, cakupan scope, dan peringkat akreditasi quartile dapat berubah sewaktu-waktu sesuai kebijakan penerbit. Website ini hadir murni sebagai <strong>media edukasi simulasi</strong> karya PKL dan bukan sumber rilis resmi akreditasi. Penulis <strong>wajib memverifikasi ulang</strong> data terkini langsung di laman web resmi penerbit serta basis data indeksasi terkait sebelum mengirimkan naskah.</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 FSTT ISTN SCIENCE — Hasil Karya PKL Siswa SMK AL-MUHTADIN (Fakhri Husain) di Labkom FSTT ISTN.</p>
+        <p style="font-size: 0.8rem; opacity: 0.8; margin-top: 5px;">Pembimbing: Riadi Marta Dinata | Sistem Informasi & Teknik Informatika</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTopBtn" title="Kembali ke Atas">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Link ScimagoJR resmi yang dituju
+        const SCIMAGO_LINK = "https://www.scimagojr.com/journalrank.php?category=1701&area=1700&type=j&page=4&total_size=366";
+
+        // Data 20 Jurnal Internasional
+        const journals = [
+            {
+                name: "International Journal of Health Geographics",
+                q: "Q1",
+                category: "GIS",
+                scope: "Analisis spasial kesehatan, SIG (GIS) dalam epidemiologi, pemetaan penyakit, geografi medis.",
+                url: "https://link.springer.com/journal/12942",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$2,990 (Sekitar Rp48.438.000)",
+                apcNote: "Berbayar (Open Access)",
+                suitable: "Sistem Informasi Geografis Kesehatan, Pemetaan Spasial Epidemiologi",
+                caution: "APC wajib dibayar jika naskah diterima. Periksa skema waiver jika tersedia."
+            },
+            {
+                name: "Journal of Machine Learning for Modeling and Computing",
+                q: "Q3",
+                category: "AI",
+                scope: "Integrasi machine learning dengan pemodelan komputasi, simulasi fisika terpadu AI, PINN.",
+                url: "https://www.begellhouse.com/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,800 (Sekitar Rp29.160.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Pemodelan Komputasi Terapan, Algoritma ML Fisika",
+                caution: "Pilih opsi pemrosesan konvensional jika tidak membutuhkan Open Access."
+            },
+            {
+                name: "IEEE Transactions on Quantum Engineering",
+                q: "Q1/Q2",
+                category: "Computer",
+                scope: "Rekayasa sistem kuantum, perangkat keras kuantum, fotonik kuantum, algoritma kuantum.",
+                url: "https://ieeexplore.ieee.org/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$2,050 (Sekitar Rp33.210.000)",
+                apcNote: "Berbayar (Fully Open Access)",
+                suitable: "Komputasi Kuantum, Rekayasa Hardware & Algoritma Kuantum",
+                caution: "Membutuhkan format penulisan IEEE standar secara ketat."
+            },
+            {
+                name: "ACM Transactions on Management Information Systems (TMIS)",
+                q: "Q1",
+                category: "Computer",
+                scope: "Manajemen sistem informasi, analitik bisnis digital, AI dalam tata kelola, e-commerce.",
+                url: "https://dl.acm.org/journal/tmis",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,800 (Sekitar Rp29.160.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Sistem Informasi Manajemen, Business Intelligence",
+                caution: "Fokus pada kontribusi manajemen dan dampak sistem IT."
+            },
+            {
+                name: "Computer Science Education",
+                q: "Q1",
+                category: "Education",
+                scope: "Pedagogi ilmu komputer, pengajaran pemrograman, kurikulum IT, computational thinking.",
+                url: "https://www.tandfonline.com/journals/ncse20",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$3,105 (Sekitar Rp50.301.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Teknologi Pembelajaran IT, Kurikulum Informatika",
+                caution: "Harus menyertakan metodologi evaluasi pendidikan yang kuat."
+            },
+            {
+                name: "Human-Centric Intelligent Systems",
+                q: "Q1/Q2",
+                category: "AI",
+                scope: "Sistem cerdas berpusat pada manusia, Human-AI collaboration, Explainable AI (XAI), etika AI.",
+                url: "https://link.springer.com/journal/44230",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,570 (Sekitar Rp25.434.000)",
+                apcNote: "Disubsidi untuk Skema Tertentu",
+                suitable: "Interaksi Manusia dan Komputer Cerdas, Etika AI",
+                caution: "Verifikasi skema subsidi langsung pada saat pengiriman naskah."
+            },
+            {
+                name: "Computers and Composition",
+                q: "Q1",
+                category: "Education",
+                scope: "Dampak teknologi komputer terhadap tulisan, literasi digital, retorika multimodal.",
+                url: "https://www.sciencedirect.com/journal/computers-and-composition",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$2,680 (Sekitar Rp43.416.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Literasi Digital, Media Pembelajaran Berbasis Komputer",
+                caution: "Perhatikan keselarasan tema dengan jurnal Elsevier ini."
+            },
+            {
+                name: "Ocean Modelling",
+                q: "Q1",
+                category: "GIS",
+                scope: "Pemodelan numerik oseanografi, dinamika fluida lautan komputasional, iklim marin.",
+                url: "https://www.sciencedirect.com/journal/ocean-modelling",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$3,370 (Sekitar Rp54.594.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Pemodelan Komputasi Kelautan & Simuasi Numerik",
+                caution: "Membutuhkan validasi data matematis/fisika yang mutakhir."
+            },
+            {
+                name: "ACM Transactions on Evolutionary Learning and Optimization (TELO)",
+                q: "Q1/Q2",
+                category: "AI",
+                scope: "Algoritma evolusioner, optimasi heuristik/metaheuristik, pemograman genetika.",
+                url: "https://dl.acm.org/journal/telo",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,800 (Sekitar Rp29.160.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Algoritma Optimasi, Evolutionary Computing",
+                caution: "Perlu bukti eksperimental performa algoritma."
+            },
+            {
+                name: "Construction Innovation",
+                q: "Q1/Q2",
+                category: "Computer",
+                scope: "Inovasi teknologi konstruksi, Building Information Modeling (BIM), otomasi infrastruktur.",
+                url: "https://www.emerald.com/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,800 - $2,500 (Rp29.160.000 - Rp40.500.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Smart Building, Aplikasi Teknik & Informatika Konstruksi",
+                caution: "Menyoroti sisi praktis dan inovasi manajerial."
+            },
+            {
+                name: "Law, Innovation and Technology",
+                q: "Q1",
+                category: "Cyber",
+                scope: "Hukum siber, regulasi kecerdasan buatan, hak kekayaan intelektual digital, privasi data.",
+                url: "https://www.tandfonline.com/journals/rlit20",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$3,105 (Sekitar Rp50.301.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Regulasi IT, Etika & Kebijakan Hukum Digital",
+                caution: "Fokus pada analisis komparatif hukum dan teknologi."
+            },
+            {
+                name: "IEEE Access",
+                q: "Q1",
+                category: "Computer",
+                scope: "Multidisiplin ilmu komputer, teknik elektro, TIK, IoT, jaringan, AI, pengolahan sinyal.",
+                url: "https://ieeexplore.ieee.org/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,950 (Sekitar Rp31.590.000)",
+                apcNote: "Wajib Bayar (Fully OA)",
+                suitable: "Riset Multidisiplin TIK, Internet of Things, AI Terapan",
+                caution: "Proses review tergolong cepat, pastikan kaidah penulisan ketat."
+            },
+            {
+                name: "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+                q: "Q1",
+                category: "AI",
+                scope: "Pemrosesan sinyal audio, pengenalan suara (speech recognition), NLP, sintesis suara.",
+                url: "https://ieeexplore.ieee.org/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$2,495 (Sekitar Rp40.419.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Natural Language Processing (NLP), Speech Processing",
+                caution: "Jurnal bereputasi sangat tinggi, membutuhkan kontribusi teori tebal."
+            },
+            {
+                name: "Education Sciences",
+                q: "Q1/Q2",
+                category: "Education",
+                scope: "Riset ilmu pendidikan, teknologi pendidikan, metode instruksional, pembelajaran digital.",
+                url: "https://www.mdpi.com/journal/education",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "2,200 CHF (Sekitar Rp40.700.000)",
+                apcNote: "Wajib Bayar (MDPI Open Access)",
+                suitable: "E-Learning, Media Interaktif Pendidikan",
+                caution: "Periksa diskon voucher institusi jika tersedia."
+            },
+            {
+                name: "Proceedings of the ACM on Measurement and Analysis of Computing Systems",
+                q: "Q1",
+                category: "Computer",
+                scope: "Evaluasi kinerja sistem komputer, pemodelan stokastik, pengukuran jaringan.",
+                url: "https://dl.acm.org/journal/pomacs",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$1,800 (Sekitar Rp29.160.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Analisis Performa Hardware & Software, Network Measurement",
+                caution: "Tingkat penerimaan sangat selektif."
+            },
+            {
+                name: "JASSS - Journal of Artificial Societies and Social Simulation",
+                q: "Q1",
+                category: "AI",
+                scope: "Simulasi sosial berbasis agen (Agent-based modeling), ilmu sosial komputasional.",
+                url: "https://www.jasss.org/",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "GRATIS / Rp0 (Diamond OA)",
+                apcNote: "Gratis Sepenuhnya (Nirlaba)",
+                suitable: "Simulasi Komputasional Sosial, Agent-Based Modeling",
+                caution: "Sangat direkomendasikan untuk riset simulasi sosial tanpa biaya."
+            },
+            {
+                name: "EAI Endorsed Transactions on AI and Robotics",
+                q: "Index",
+                category: "AI",
+                scope: "Kecerdasan buatan terapan, robotika otonom, persepsi robot, kontrol cerdas.",
+                url: "https://publications.eai.eu/index.php/airo",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "GRATIS / Rp0 (Diamond OA)",
+                apcNote: "Gratis Sepenuhnya",
+                suitable: "Robotika Terapan, Kontrol Sistem Cerdas",
+                caution: "Jurnal Diamond OA berakreditasi berkembang di Eropa."
+            },
+            {
+                name: "Journal of Cybersecurity and Privacy",
+                q: "Q2/Q3",
+                category: "Cyber",
+                scope: "Keamanan siber, teknik perlindungan privasi data, kriptografi, keamanan IoT.",
+                url: "https://www.mdpi.com/journal/jcp",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "1,600 CHF (Sekitar Rp29.600.000)",
+                apcNote: "Wajib Bayar (MDPI)",
+                suitable: "Keamanan Komputer, Kriptografi & Privasi IoT",
+                caution: "Periksa pembaruan biaya APC di laman resmi MDPI."
+            },
+            {
+                name: "Journal of Reliable Intelligent Environments",
+                q: "Q1/Q2",
+                category: "Computer",
+                scope: "Lingkungan cerdas andal (ambient intelligence), smart home/city, komputasi pervasif.",
+                url: "https://link.springer.com/journal/40860",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "$2,890 (Sekitar Rp46.818.000) / Gratis Regular",
+                apcNote: "Gratis untuk Skema Regular",
+                suitable: "Smart City, Internet of Things, Ambient Systems",
+                caution: "Pilih jalur publikasi tradisional jika tidak ada anggaran APC."
+            },
+            {
+                name: "Foundations and Trends in Information Retrieval",
+                q: "Q1",
+                category: "AI",
+                scope: "Temu kembali informasi (Information Retrieval), mesin pencari, sistem rekomendasi.",
+                url: "https://dl.acm.org/journal/trir",
+                sintaUrl: SCIMAGO_LINK,
+                apc: "Jalur Konvensional Gratis untuk Penulis",
+                apcNote: "Gratis (Edisi Monograf)",
+                suitable: "Search Engine, Recommender Systems, Text Mining",
+                caution: "Menerbitkan tulisan monograf riset yang mendalam."
+            }
+        ];
+
+        // Render Cards Function
+        function renderJournals(filteredList) {
+            const grid = document.getElementById('journalGrid');
+            grid.innerHTML = '';
+
+            if(filteredList.length === 0) {
+                grid.innerHTML = `<div style="grid-column: 1/-1; text-align: center; padding: 2rem; color: var(--text-muted);">Tidak ada jurnal yang cocok dengan pencarian Anda.</div>`;
+                return;
+            }
+
+            filteredList.forEach(item => {
+                const card = document.createElement('div');
+                card.className = 'journal-card';
+                card.innerHTML = `
+                    <svg class="wolf-corner wolf-tl"><use href="#wolf-hologram"/></svg>
+                    <svg class="wolf-corner wolf-tr"><use href="#wolf-hologram"/></svg>
+                    <svg class="wolf-corner wolf-bl"><use href="#wolf-hologram"/></svg>
+                    <svg class="wolf-corner wolf-br"><use href="#wolf-hologram"/></svg>
+
+                    <div>
+                        <div class="badge-q">${item.q}</div>
+                        <h3 class="card-title">${item.name}</h3>
+                        
+                        <div class="card-info">
+                            <strong>Scope Utama:</strong> ${item.scope}
+                        </div>
+                        
+                        <div class="apc-box">
+                            <strong>APC:</strong> ${item.apc}<br>
+                            <span style="font-weight:600; color:var(--primary-red);">${item.apcNote}</span>
+                        </div>
+
+                        <div class="card-info">
+                            <strong>Cocok Untuk:</strong> ${item.suitable}
+                        </div>
+                    </div>
+
+                    <div>
+                        <div class="card-info" style="margin-top: 5px;">
+                            <strong>Catatan Kehati-hatian:</strong> ${item.caution}
+                        </div>
+                        
+                        <div class="verify-note">
+                            <i class="fa-solid fa-clock-rotate-left"></i> Terakhir perlu diverifikasi: Periksa kembali sebelum submit.
+                        </div>
+
+                        <div class="card-actions">
+                            <a href="${item.url}" target="_blank" rel="noopener" class="btn-card btn-official">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Kunjungi Jurnal
+                            </a>
+                            <a href="${item.sintaUrl}" target="_blank" rel="noopener" class="btn-card btn-sinta">
+                                <i class="fa-solid fa-magnifying-glass"></i> Cek Akreditasi
+                            </a>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        // Search & Filter Logic
+        const searchInput = document.getElementById('searchInput');
+        const scopeFilter = document.getElementById('scopeFilter');
+
+        function filterData() {
+            const searchTerm = searchInput.value.toLowerCase();
+            const selectedCategory = scopeFilter.value;
+
+            const filtered = journals.filter(item => {
+                const matchesSearch = item.name.toLowerCase().includes(searchTerm) || 
+                                      item.scope.toLowerCase().includes(searchTerm) ||
+                                      item.suitable.toLowerCase().includes(searchTerm);
+                
+                const matchesCategory = (selectedCategory === 'ALL') || (item.category === selectedCategory);
+
+                return matchesSearch && matchesCategory;
+            });
+
+            renderJournals(filtered);
+        }
+
+        searchInput.addEventListener('input', filterData);
+        scopeFilter.addEventListener('change', filterData);
+
+        // Dark/Light Theme Toggle
+        const themeToggle = document.getElementById('themeToggle');
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = document.body.getAttribute('data-theme');
+            if (currentTheme === 'dark') {
+                document.body.removeAttribute('data-theme');
+                themeToggle.innerHTML = `<i class="fa-solid fa-moon"></i> Mode`;
+            } else {
+                document.body.setAttribute('data-theme', 'dark');
+                themeToggle.innerHTML = `<i class="fa-solid fa-sun"></i> Mode`;
+            }
+        });
+
+        // Back to Top Logic
+        const backToTopBtn = document.getElementById('backToTopBtn');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        });
+
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Initial Render
+        renderJournals(journals);
+    </script>
+</body>
+</html>
